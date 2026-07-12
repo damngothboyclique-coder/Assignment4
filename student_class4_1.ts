@@ -1,5 +1,3 @@
-// student_class.ts (หรือนำไปใส่ใน index.ts)
-
 class Student {
  
     name: string;
